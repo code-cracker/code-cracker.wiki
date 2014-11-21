@@ -18,7 +18,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 * `TernaryOperatorAnalyzer` (assignment): CC0014
 * `UnnecessaryParenthesisAnalyzer`: CC0015
 * `Detect direct event invocation`: CC0016
-* ``: CC0017
+* `AutoPropertyAnalyzer`: CC0017
 * ``: CC0018
 * ``: CC0019
 * ``: CC0020
