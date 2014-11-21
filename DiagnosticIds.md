@@ -21,7 +21,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 * `AutoPropertyAnalyzer`: CC0017
 * `Existence ?. operator`: CC0018
 * `Switch instead of if`: CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
-* ``: CC0020
+* `Convert Lambda to Method Group`: CC0020 [#49](https://github.com/code-cracker/code-cracker/issues/49)
 * ``: CC0021
 * ``: CC0022
 * ``: CC0023
