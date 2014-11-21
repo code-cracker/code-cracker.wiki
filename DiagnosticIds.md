@@ -1,0 +1,34 @@
+# Diagnostic Ids
+
+After discussions on issue [41](https://github.com/code-cracker/code-cracker/issues/41) we have decided on the format `CC0001` for the diagnostic ids.
+
+* `AlwaysUseVarAnalyzer`: CC0001
+* `ArgumentExceptionAnalyzer`: CC0002
+* `CatchEmptyAnalyzer`: CC0003
+* `EmptyCatchBlockAnalyzer`: CC0004
+* `EmptyObjectInitializerAnalyzer`: CC0005
+* `ForInArrayAnalyzer`: CC0006
+* `IfReturnTrueAnalyzer`: CC0007
+* `ObjectInitializerAnalyzer` (local declaration): CC0008
+* `ObjectInitializerAnalyzer` (assignment): CC0009
+* `RegexAnalyzer`: CC0010
+* `RemoveWhereWhenItIsPossibleAnalyzer`: CC0011
+* `RethrowExceptionAnalyzer`: CC0012
+* `TernaryOperatorAnalyzer` (return): CC0013
+* `TernaryOperatorAnalyzer` (assignment): CC0014
+* `UnnecessaryParenthesisAnalyzer`: CC0015
+* ``: CC0016
+* ``: CC0017
+* ``: CC0018
+* ``: CC0019
+* ``: CC0020
+* ``: CC0021
+* ``: CC0022
+* ``: CC0023
+* ``: CC0024
+* ``: CC0025
+* ``: CC0026
+* ``: CC0027
+* ``: CC0028
+
+Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
