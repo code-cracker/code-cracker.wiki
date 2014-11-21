@@ -20,7 +20,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 * `Detect direct event invocation`: CC0016
 * `AutoPropertyAnalyzer`: CC0017
 * `Existence ?. operator`: CC0018
-* ``: CC0019
+* `Switch instead of if`: CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
 * ``: CC0020
 * ``: CC0021
 * ``: CC0022
