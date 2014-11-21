@@ -16,7 +16,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `RegexAnalyzer`                                 | CC0010
 | `RemoveWhereWhenItIsPossibleAnalyzer`           | CC0011
 | `RethrowExceptionAnalyzer`                      | CC0012
-| `TernaryOperatorAnalyzer` (return)              | CC0013
+| `TernaryOperatorAnalyzer` (return)              | CC0013 [#13](https://github.com/code-cracker/code-cracker/issues/13)
 | `TernaryOperatorAnalyzer` (assignment)          | CC0014
 | `UnnecessaryParenthesisAnalyzer`                | CC0015
 | `Detect direct event invocation`                | CC0016
