@@ -24,7 +24,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Existence ?. operator`                         | CC0018
 | `Switch instead of if`                          | CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
 | `Convert Lambda to Method Group`                | CC0020 [#49](https://github.com/code-cracker/code-cracker/issues/49)
-| ``                                              | CC0021
+| `nameof when string with the same name of a parameter` | CC0021 [#40](https://github.com/code-cracker/code-cracker/issues/40)
 | ``                                              | CC0022
 | ``                                              | CC0023
 | ``                                              | CC0024
