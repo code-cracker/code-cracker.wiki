@@ -25,7 +25,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Switch instead of if`                          | CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
 | `Convert Lambda to Method Group`                | CC0020 [#49](https://github.com/code-cracker/code-cracker/issues/49)
 | `nameof when string with the same name of a parameter` | CC0021 [#40](https://github.com/code-cracker/code-cracker/issues/40)
-| ``                                              | CC0022
+| `IDisposable not assigned to a field is not being disposed` | CC0022 [#28](https://github.com/code-cracker/code-cracker/issues/28)
 | ``                                              | CC0023
 | ``                                              | CC0024
 | ``                                              | CC0025
