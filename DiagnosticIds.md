@@ -32,5 +32,13 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | ``                                              | CC0026
 | ``                                              | CC0027
 | ``                                              | CC0028
+| ``                                              | CC0029
+| ``                                              | CC0030
+| ``                                              | CC0031
+| ``                                              | CC0032
+| ``                                              | CC0033
+| ``                                              | CC0034
+| ``                                              | CC0035
+
 
 Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
