@@ -29,7 +29,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `SealedAttributeAnalyzer`                       | CC0023
 | `StaticConstructorExceptionAnalyzer`            | CC0024
 | `EmptyFinalizerAnalyser`                        | CC0025
-| ``                                              | CC0026
+| `Check null on event to avoid race condition when invoking it` | CC0026 [#61](https://github.com/code-cracker/code-cracker/issues/61)
 | ``                                              | CC0027
 | ``                                              | CC0028
 | ``                                              | CC0029
