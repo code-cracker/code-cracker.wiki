@@ -30,7 +30,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `StaticConstructorExceptionAnalyzer`            | CC0024
 | `EmptyFinalizerAnalyser`                        | CC0025
 | `Check null on event to avoid race condition when invoking it` | CC0026 [#61](https://github.com/code-cracker/code-cracker/issues/61)
-| ``                                              | CC0027
+| `Implement IEquatable<T> on Value Types` | CC0027 [#60](https://github.com/code-cracker/code-cracker/issues/60)
 | ``                                              | CC0028
 | ``                                              | CC0029
 | ``                                              | CC0030
