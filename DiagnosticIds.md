@@ -26,9 +26,9 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert Lambda to Method Group`                | CC0020 [#49](https://github.com/code-cracker/code-cracker/issues/49)
 | `nameof when string with the same name of a parameter` | CC0021 [#40](https://github.com/code-cracker/code-cracker/issues/40)
 | `IDisposable not assigned to a field is not being disposed` | CC0022 [#28](https://github.com/code-cracker/code-cracker/issues/28)
-| ``                                              | CC0023
-| ``                                              | CC0024
-| ``                                              | CC0025
+| `SealedAttributeAnalyzer`                       | CC0023
+| `StaticConstructorExceptionAnalyzer`            | CC0024
+| `EmptyFinalizerAnalyser`                        | CC0025
 | ``                                              | CC0026
 | ``                                              | CC0027
 | ``                                              | CC0028
