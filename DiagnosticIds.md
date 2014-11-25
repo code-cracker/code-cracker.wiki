@@ -31,7 +31,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `EmptyFinalizerAnalyser`                        | CC0025
 | `Check null on event to avoid race condition when invoking it` | CC0026 [#61](https://github.com/code-cracker/code-cracker/issues/61)
 | `Implement IEquatable<T> on Value Types`         | CC0027 [#60](https://github.com/code-cracker/code-cracker/issues/60)
-| `Change from `as` operator to direct cast`      | CC0028 [#65](https://github.com/code-cracker/code-cracker/issues/65)
+| `Change from as operator to direct cast`      | CC0028 [#65](https://github.com/code-cracker/code-cracker/issues/65)
 | ``                                              | CC0029
 | ``                                              | CC0030
 | ``                                              | CC0031
