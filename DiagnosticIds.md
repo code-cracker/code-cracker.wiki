@@ -19,7 +19,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `TernaryOperatorAnalyzer` (return)              | CC0013
 | `TernaryOperatorAnalyzer` (assignment)          | CC0014
 | `UnnecessaryParenthesisAnalyzer`                | CC0015
-| `DirectEventInvocation`                         | CC0016 [#55] (https://github.com/code-cracker/code-cracker/issues/55)
+| `DirectEventInvocationAnalyzer`                 | CC0016 [#55] (https://github.com/code-cracker/code-cracker/issues/55)
 | `AutoPropertyAnalyzer`                          | CC0017
 | `Existence ?. operator`                         | CC0018 [#13](https://github.com/code-cracker/code-cracker/issues/13)
 | `Switch instead of if`                          | CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
@@ -28,7 +28,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `IDisposable not assigned to a field is not being disposed` | CC0022 [#28](https://github.com/code-cracker/code-cracker/issues/28)
 | `SealedAttributeAnalyzer`                       | CC0023
 | `StaticConstructorExceptionAnalyzer`            | CC0024
-| `EmptyFinalizerAnalyser`                        | CC0025
+| `EmptyFinalizerAnalyzer`                        | CC0025
 | `Check null on event to avoid race condition when invoking it` | CC0026 [#61](https://github.com/code-cracker/code-cracker/issues/61)
 | `Implement IEquatable<T> on Value Types`         | CC0027 [#60](https://github.com/code-cracker/code-cracker/issues/60)
 | `Change from as operator to direct cast`      | CC0028 [#65](https://github.com/code-cracker/code-cracker/issues/65)
