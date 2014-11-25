@@ -19,7 +19,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `TernaryOperatorAnalyzer` (return)              | CC0013
 | `TernaryOperatorAnalyzer` (assignment)          | CC0014
 | `UnnecessaryParenthesisAnalyzer`                | CC0015
-| `Detect direct event invocation`                | CC0016 [#55] (https://github.com/code-cracker/code-cracker/issues/55)
+| `DirectEventInvocation`                         | CC0016 [#55] (https://github.com/code-cracker/code-cracker/issues/55)
 | `AutoPropertyAnalyzer`                          | CC0017
 | `Existence ?. operator`                         | CC0018 [#13](https://github.com/code-cracker/code-cracker/issues/13)
 | `Switch instead of if`                          | CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
