@@ -1,6 +1,6 @@
 ## Agenda:
 
-* Issues with "needs discussion"
+* Issues that [need discussion](https://github.com/code-cracker/code-cracker/labels/needs%20discussion).
   * Guidelines for branch integration and commit messages
   * Prefer Hidden diagnostics to Refactorings
   * Shouldn't we support VB?
