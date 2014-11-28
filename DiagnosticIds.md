@@ -19,7 +19,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `TernaryOperatorAnalyzer` (return)              | CC0013
 | `TernaryOperatorAnalyzer` (assignment)          | CC0014
 | `UnnecessaryParenthesisAnalyzer`                | CC0015
-| `CopyEventToVariableBeforeFireAnalyzer`         | CC0016 [#55] (https://github.com/code-cracker/code-cracker/issues/55)
+| `CopyEventToVariableBeforeFireAnalyzer`         | CC0016
 | `AutoPropertyAnalyzer`                          | CC0017
 | `Existence ?. operator`                         | CC0018 [#13](https://github.com/code-cracker/code-cracker/issues/13)
 | `Switch instead of if`                          | CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
@@ -34,7 +34,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Change from as operator to direct cast`      | CC0028 [#65](https://github.com/code-cracker/code-cracker/issues/65)
 | `DisposablesShouldCallSuppressFinalizeAnalyzer` | CC0029
 | `MakeLocalVariableConstWhenItIsPossibleAnalyzer` | CC0030
-| `UseInvokeMethodToFireEventAnalyzer`            | CC0031 [#55] (https://github.com/code-cracker/code-cracker/issues/55)
+| `UseInvokeMethodToFireEventAnalyzer`            | CC0031
 | ``                                              | CC0032
 | ``                                              | CC0033
 | ``                                              | CC0034
