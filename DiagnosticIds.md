@@ -21,19 +21,19 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `UnnecessaryParenthesisAnalyzer`                | CC0015
 | `CopyEventToVariableBeforeFireAnalyzer`         | CC0016
 | `AutoPropertyAnalyzer`                          | CC0017
-| `Existence ?. operator`                         | CC0018 [#13](https://github.com/code-cracker/code-cracker/issues/13)
-| `Switch instead of if`                          | CC0019 [#39](https://github.com/code-cracker/code-cracker/issues/39)
+| `ExistenceOperatorAnalyzer`                     | CC0018
+| `ConvertToSwitchAnalyzer`                       | CC0019
 | `Convert Lambda to Method Group`                | CC0020 [#49](https://github.com/code-cracker/code-cracker/issues/49)
-| `nameof when string with the same name of a parameter` | CC0021 [#40](https://github.com/code-cracker/code-cracker/issues/40)
+| `NameOfAnalyzer`                                | CC0021
 | `IDisposable not assigned to a field is not being disposed` | CC0022 [#28](https://github.com/code-cracker/code-cracker/issues/28)
 | `SealedAttributeAnalyzer`                       | CC0023
 | `StaticConstructorExceptionAnalyzer`            | CC0024
 | `EmptyFinalizerAnalyzer`                        | CC0025
-| `Check null on event to avoid race condition when invoking it` | CC0026 [#61](https://github.com/code-cracker/code-cracker/issues/61)
-| `Implement IEquatable<T> on Value Types`         | CC0027 [#60](https://github.com/code-cracker/code-cracker/issues/60)
-| `Change from as operator to direct cast`      | CC0028 [#65](https://github.com/code-cracker/code-cracker/issues/65)
+| `` | CC0026
+| `Implement IEquatable<T> on Value Types`        | CC0027 [#60](https://github.com/code-cracker/code-cracker/issues/60)
+| `Change from as operator to direct cast`        | CC0028 [#65](https://github.com/code-cracker/code-cracker/issues/65)
 | `DisposablesShouldCallSuppressFinalizeAnalyzer` | CC0029
-| `MakeLocalVariableConstWhenItIsPossibleAnalyzer` | CC0030
+| `MakeLocalVariableConstWhenItIsPossibleAnalyzer`| CC0030
 | `UseInvokeMethodToFireEventAnalyzer`            | CC0031
 | ``                                              | CC0032
 | ``                                              | CC0033
