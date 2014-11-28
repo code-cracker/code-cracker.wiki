@@ -33,7 +33,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Implement IEquatable<T> on Value Types`         | CC0027 [#60](https://github.com/code-cracker/code-cracker/issues/60)
 | `Change from as operator to direct cast`      | CC0028 [#65](https://github.com/code-cracker/code-cracker/issues/65)
 | `DisposablesShouldCallSuppressFinalizeAnalyzer` | CC0029
-| `Make a variable const whenever it's possible` | CC0030 [#79](https://github.com/code-cracker/code-cracker/issues/79)
+| `MakeLocalVariableConstWhenItIsPossibleAnalyzer` | CC0030
 | ``                                              | CC0031
 | ``                                              | CC0032
 | ``                                              | CC0033
