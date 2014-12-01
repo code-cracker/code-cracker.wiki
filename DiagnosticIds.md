@@ -42,8 +42,18 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Improve double/float comparisons`              | CC0036 [#25](https://github.com/code-cracker/code-cracker/issues/25)
 | `Remove commented code`                         | CC0037 [#98](https://github.com/code-cracker/code-cracker/issues/98)
 | `Convert method body to expression bodied member`| CC0038 [#101](https://github.com/code-cracker/code-cracker/issues/101)
-| ``                                              | CC0039
+| `use of stringbuilder when you have a while loop`                                              | CC0039 [#34](https://github.com/code-cracker/code-cracker/issues/34)
 | ``                                              | CC0040
+| ``                                              | CC0041
+| ``                                              | CC0042
+| ``                                              | CC0043
+| ``                                              | CC0044
+| ``                                              | CC0045
+| ``                                              | CC0046
+| ``                                              | CC0047
+| ``                                              | CC0048
+| ``                                              | CC0049
+
 
 
 Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
