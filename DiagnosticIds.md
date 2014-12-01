@@ -44,9 +44,9 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert method body to expression bodied member`| CC0038 [#101](https://github.com/code-cracker/code-cracker/issues/101)
 | `use of stringbuilder when you have a while loop`                                              | CC0039 [#34](https://github.com/code-cracker/code-cracker/issues/34)
 | `Warning potential null in fields, variables and arguments`                                              | CC0040 [#96](https://github.com/code-cracker/code-cracker/issues/96)
-| `Align Equals on Variable Assignment statements` | CC0041 [#29](https://github.com/code-cracker/code-cracker/issues/29)
-| `Invert loop for 0..n and n..0` | CC0042 [#87](https://github.com/code-cracker/code-cracker/issues/87)
-| ``                                              | CC0043
+| `Align Equals on Variable Assignment statements`| CC0041 [#29](https://github.com/code-cracker/code-cracker/issues/29)
+| `Invert loop for 0..n and n..0`                 | CC0042 [#87](https://github.com/code-cracker/code-cracker/issues/87)
+| `"Not Any" to "All"`                            | CC0043 [#31](https://github.com/code-cracker/code-cracker/issues/31)
 | ``                                              | CC0044
 | ``                                              | CC0045
 | ``                                              | CC0046
