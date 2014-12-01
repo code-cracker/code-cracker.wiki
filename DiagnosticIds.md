@@ -35,9 +35,14 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `DisposablesShouldCallSuppressFinalizeAnalyzer` | CC0029
 | `MakeLocalVariableConstWhenItIsPossibleAnalyzer`| CC0030
 | `UseInvokeMethodToFireEventAnalyzer`            | CC0031
-| ``                                              | CC0032
-| ``                                              | CC0033
+| `ShouldImplementIDisposable.Info`               | CC0032
+| `ShouldImplementIDisposable.Warning`            | CC0033
 | ``                                              | CC0034
+| ``                                              | CC0035
+| ``                                              | CC0035
+| ``                                              | CC0035
+| ``                                              | CC0035
+| ``                                              | CC0035
 | ``                                              | CC0035
 
 
