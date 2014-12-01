@@ -38,7 +38,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `ShouldImplementIDisposable.Info`               | CC0032 [#30](https://github.com/code-cracker/code-cracker/issues/30)
 | `ShouldImplementIDisposable.Warning`            | CC0033 [#30](https://github.com/code-cracker/code-cracker/issues/30)
 | `Supress assignment of default value`           | CC0034 [#9](https://github.com/code-cracker/code-cracker/issues/9)
-| ``                                              | CC0035
+| `Reorder class`                                 | CC0035 [#76](https://github.com/code-cracker/code-cracker/issues/76)
 | ``                                              | CC0036
 | ``                                              | CC0037
 | ``                                              | CC0038
