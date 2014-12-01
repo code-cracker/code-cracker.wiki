@@ -53,6 +53,17 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | ``                                              | CC0047
 | ``                                              | CC0048
 | ``                                              | CC0049
+| ``                                              | CC0050
+| ``                                              | CC0051
+| ``                                              | CC0052
+| ``                                              | CC0053
+| ``                                              | CC0054
+| ``                                              | CC0055
+| ``                                              | CC0056
+| ``                                              | CC0057
+| ``                                              | CC0058
+| ``                                              | CC0059
+| ``                                              | CC0060
 
 
 
