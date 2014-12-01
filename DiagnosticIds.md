@@ -40,7 +40,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Supress assignment of default value`           | CC0034 [#9](https://github.com/code-cracker/code-cracker/issues/9)
 | `Reorder class`                                 | CC0035 [#76](https://github.com/code-cracker/code-cracker/issues/76)
 | `Improve double/float comparisons`              | CC0036 [#25](https://github.com/code-cracker/code-cracker/issues/25)
-| ``                                              | CC0037
+| `Remove commented code`                         | CC0037 [#98](https://github.com/code-cracker/code-cracker/issues/98)
 | ``                                              | CC0038
 | ``                                              | CC0039
 | ``                                              | CC0040
