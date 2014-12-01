@@ -44,7 +44,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert method body to expression bodied member`| CC0038 [#101](https://github.com/code-cracker/code-cracker/issues/101)
 | `use of stringbuilder when you have a while loop`                                              | CC0039 [#34](https://github.com/code-cracker/code-cracker/issues/34)
 | `Warning potential null in fields, variables and arguments`                                              | CC0040 [#96](https://github.com/code-cracker/code-cracker/issues/96)
-| ``                                              | CC0041
+| `Align Equals on Variable Assignment statements` | CC0041 [#29](https://github.com/code-cracker/code-cracker/issues/29)
 | ``                                              | CC0042
 | ``                                              | CC0043
 | ``                                              | CC0044
