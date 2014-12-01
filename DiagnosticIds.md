@@ -41,7 +41,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Reorder class`                                 | CC0035 [#76](https://github.com/code-cracker/code-cracker/issues/76)
 | `Improve double/float comparisons`              | CC0036 [#25](https://github.com/code-cracker/code-cracker/issues/25)
 | `Remove commented code`                         | CC0037 [#98](https://github.com/code-cracker/code-cracker/issues/98)
-| ``                                              | CC0038
+| `Convert method body to expression bodied member`| CC0038 [#101](https://github.com/code-cracker/code-cracker/issues/101)
 | ``                                              | CC0039
 | ``                                              | CC0040
 
