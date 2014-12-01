@@ -47,7 +47,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Align Equals on Variable Assignment statements`| CC0041 [#29](https://github.com/code-cracker/code-cracker/issues/29)
 | `Invert loop for 0..n and n..0`                 | CC0042 [#87](https://github.com/code-cracker/code-cracker/issues/87)
 | `"Not Any" to "All"`                            | CC0043 [#31](https://github.com/code-cracker/code-cracker/issues/31)
-| ``                                              | CC0044
+| `Excess parameters in methods`                  | CC0044 [#44](https://github.com/code-cracker/code-cracker/issues/44)
 | ``                                              | CC0045
 | ``                                              | CC0046
 | ``                                              | CC0047
