@@ -49,8 +49,8 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `"Not Any" to "All"`                            | CC0043 [#31](https://github.com/code-cracker/code-cracker/issues/31)
 | `Excess parameters in methods`                  | CC0044 [#44](https://github.com/code-cracker/code-cracker/issues/44)
 | `StringRepresentationRegularString`             | CC0045 [#93](https://github.com/code-cracker/code-cracker/pull/93)
-| `StringRepresentationVerbatimString`            | CC0046 [#32](https://github.com/code-cracker/code-cracker/issues/32)
-| `PropertyPrivateSet`                            | CC0047
+| `StringRepresentationVerbatimString`            | CC0046 
+| `PropertyPrivateSet`                            | CC0047 [#32](https://github.com/code-cracker/code-cracker/issues/32)
 | ``                                              | CC0048
 | ``                                              | CC0049
 | ``                                              | CC0050
