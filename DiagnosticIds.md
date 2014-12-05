@@ -51,7 +51,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `StringRepresentationRegularString`             | CC0045 [#93](https://github.com/code-cracker/code-cracker/pull/93)
 | `StringRepresentationVerbatimString`            | CC0046 
 | `PropertyPrivateSet`                            | CC0047 [#32](https://github.com/code-cracker/code-cracker/issues/32)
-| ``                                              | CC0048
+| `Change from string.Format to string interpolation` | CC0048 [#133](https://github.com/code-cracker/code-cracker/issues/133)
 | ``                                              | CC0049
 | ``                                              | CC0050
 | ``                                              | CC0051
