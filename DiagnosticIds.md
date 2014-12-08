@@ -52,7 +52,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `StringRepresentationVerbatimString`            | CC0046 
 | `PropertyPrivateSet`                            | CC0047 [#32](https://github.com/code-cracker/code-cracker/issues/32)
 | `Change from string.Format to string interpolation` | CC0048 [#133](https://github.com/code-cracker/code-cracker/issues/133)
-| ``                                              | CC0049
+| `Simplify redundant Boolean comparisons` | CC0049 [#124](https://github.com/code-cracker/code-cracker/issues/124)
 | ``                                              | CC0050
 | ``                                              | CC0051
 | ``                                              | CC0052
