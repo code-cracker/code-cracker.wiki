@@ -40,9 +40,9 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Supress assignment of default value`           | CC0034 [#9](https://github.com/code-cracker/code-cracker/issues/9)
 | `Reorder class`                                 | CC0035 [#76](https://github.com/code-cracker/code-cracker/issues/76)
 | `Improve double/float comparisons`              | CC0036 [#25](https://github.com/code-cracker/code-cracker/issues/25)
-| `Remove commented code`                         | CC0037 [#98](https://github.com/code-cracker/code-cracker/issues/98)
-| `Convert method body to expression bodied member`| CC0038 [#101](https://github.com/code-cracker/code-cracker/issues/101)
-| `use of stringbuilder when you have a while loop`                                              | CC0039 [#34](https://github.com/code-cracker/code-cracker/issues/34)
+| `RemoveCommentedCodeAnalyzer`                   | CC0037
+| `ConvertToExpressionBodiedMemberAnalyzer`       | CC0038
+| `use of stringbuilder when you have a while loop` | CC0039 [#34](https://github.com/code-cracker/code-cracker/issues/34)
 | `Warning potential null in fields, variables and arguments`                                              | CC0040 [#96](https://github.com/code-cracker/code-cracker/issues/96)
 | `Align Equals on Variable Assignment statements`| CC0041 [#29](https://github.com/code-cracker/code-cracker/issues/29)
 | `InvertForAnalyzer`                             | CC0042
