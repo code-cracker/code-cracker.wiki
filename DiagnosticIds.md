@@ -45,15 +45,15 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `use of stringbuilder when you have a while loop`                                              | CC0039 [#34](https://github.com/code-cracker/code-cracker/issues/34)
 | `Warning potential null in fields, variables and arguments`                                              | CC0040 [#96](https://github.com/code-cracker/code-cracker/issues/96)
 | `Align Equals on Variable Assignment statements`| CC0041 [#29](https://github.com/code-cracker/code-cracker/issues/29)
-| `Invert loop for 0..n and n..0`                 | CC0042 [#87](https://github.com/code-cracker/code-cracker/issues/87)
+| `InvertForAnalyzer`                             | CC0042
 | `"Not Any" to "All"`                            | CC0043 [#31](https://github.com/code-cracker/code-cracker/issues/31)
 | `Excess parameters in methods`                  | CC0044 [#44](https://github.com/code-cracker/code-cracker/issues/44)
 | `StringRepresentationRegularString`             | CC0045 [#93](https://github.com/code-cracker/code-cracker/pull/93)
 | `StringRepresentationVerbatimString`            | CC0046 
-| `PropertyPrivateSet`                            | CC0047 [#32](https://github.com/code-cracker/code-cracker/issues/32)
-| `Change from string.Format to string interpolation` | CC0048 [#133](https://github.com/code-cracker/code-cracker/issues/133)
-| `Simplify redundant Boolean comparisons` | CC0049 [#124](https://github.com/code-cracker/code-cracker/issues/124)
-| `Convert Nullable<T> to T?` | CC0050
+| `PropertyPrivateSetAnalyzer`                    | CC0047
+| `StringFormatAnalyzer`                          | CC0048
+| `SimplifyRedundantBooleanComparisonsAnalyzer`   | CC0049
+| `Convert Nullable<T> to T?`                     | CC0050
 | `Remove async and return task directly` | CC0051 [#151](https://github.com/code-cracker/code-cracker/issues/151)
 | `Detect read-only fields and fix adding the "readonly" modifier` | CC0052 [#86](https://github.com/code-cracker/code-cracker/issues/86)
 | ``                                              | CC0053
