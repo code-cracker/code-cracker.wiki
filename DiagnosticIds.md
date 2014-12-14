@@ -48,8 +48,8 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `InvertForAnalyzer`                             | CC0042
 | `"Not Any" to "All"`                            | CC0043 [#31](https://github.com/code-cracker/code-cracker/issues/31)
 | `Excess parameters in methods`                  | CC0044 [#44](https://github.com/code-cracker/code-cracker/issues/44)
-| `StringRepresentationRegularString`             | CC0045 [#93](https://github.com/code-cracker/code-cracker/pull/93)
-| `StringRepresentationVerbatimString`            | CC0046 
+| `StringRepresentationAnalyzer.RegularString`    | CC0045
+| `StringRepresentationAnalyzer.VerbatimString`   | CC0046 
 | `PropertyPrivateSetAnalyzer`                    | CC0047
 | `StringFormatAnalyzer`                          | CC0048
 | `SimplifyRedundantBooleanComparisonsAnalyzer`   | CC0049
