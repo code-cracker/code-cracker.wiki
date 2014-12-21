@@ -35,8 +35,8 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `DisposablesShouldCallSuppressFinalizeAnalyzer` | CC0029
 | `MakeLocalVariableConstWhenItIsPossibleAnalyzer`| CC0030
 | `UseInvokeMethodToFireEventAnalyzer`            | CC0031
-| `ShouldImplementIDisposable.Info`               | CC0032 [#30](https://github.com/code-cracker/code-cracker/issues/30)
-| `ShouldImplementIDisposable.Warning`            | CC0033 [#30](https://github.com/code-cracker/code-cracker/issues/30)
+| `DisposableFieldNotDisposedAnalyzer.Info`       | CC0032
+| `DisposableFieldNotDisposedAnalyzer.Warning`    | CC0033
 | `Supress assignment of default value`           | CC0034 [#9](https://github.com/code-cracker/code-cracker/issues/9)
 | `Reorder class`                                 | CC0035 [#76](https://github.com/code-cracker/code-cracker/issues/76)
 | `Improve double/float comparisons`              | CC0036 [#25](https://github.com/code-cracker/code-cracker/issues/25)
