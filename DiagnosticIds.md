@@ -58,7 +58,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Detect read-only fields and fix adding the "readonly" modifier` | CC0052 [#86](https://github.com/code-cracker/code-cracker/issues/86)
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
 | `JsonConvert.DeserializeObject`                 | CC0054 [#2](https://github.com/code-cracker/code-cracker/issues/2)
-| ``                                              | CC0055
+| `Unreachable code`                              | CC0055 [#21](https://github.com/code-cracker/code-cracker/issues/21)
 | ``                                              | CC0056
 | ``                                              | CC0057
 | ``                                              | CC0058
