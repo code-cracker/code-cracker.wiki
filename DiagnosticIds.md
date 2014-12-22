@@ -62,8 +62,29 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Remove unused variables`                       | CC0056 [#23](https://github.com/code-cracker/code-cracker/issues/23)
 | `Remove unused parameters`                      | CC0057 [#24](https://github.com/code-cracker/code-cracker/issues/24)
 | `Encapsulate field as read-only or write-only`  | CC0058 [#26](https://github.com/code-cracker/code-cracker/issues/26)
-| ``                                              | CC0059
+| `Generate Equals() and GetHashCode() for reference types` | CC0059 [#50](https://github.com/code-cracker/code-cracker/issues/50)
 | ``                                              | CC0060
+| ``                                              | CC0061
+| ``                                              | CC0062
+| ``                                              | CC0063
+| ``                                              | CC0064
+| ``                                              | CC0065
+| ``                                              | CC0066
+| ``                                              | CC0067
+| ``                                              | CC0068
+| ``                                              | CC0069
+| ``                                              | CC0070
+| ``                                              | CC0071
+| ``                                              | CC0072
+| ``                                              | CC0073
+| ``                                              | CC0074
+| ``                                              | CC0075
+| ``                                              | CC0076
+| ``                                              | CC0077
+| ``                                              | CC0078
+| ``                                              | CC0079
+| ``                                              | CC0080
+
 
 
 
