@@ -60,7 +60,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `JsonConvert.DeserializeObject`                 | CC0054 [#2](https://github.com/code-cracker/code-cracker/issues/2)
 | `Unreachable code`                              | CC0055 [#21](https://github.com/code-cracker/code-cracker/issues/21)
 | `Remove unused variables`                       | CC0056 [#23](https://github.com/code-cracker/code-cracker/issues/23)
-| ``                                              | CC0057
+| `Remove unused parameters`                      | CC0057 [#24](https://github.com/code-cracker/code-cracker/issues/24)
 | ``                                              | CC0058
 | ``                                              | CC0059
 | ``                                              | CC0060
