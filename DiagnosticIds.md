@@ -56,7 +56,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert Nullable<T> to T?`                     | CC0050
 | `Remove async and return task directly` | CC0051 [#151](https://github.com/code-cracker/code-cracker/issues/151)
 | `Detect read-only fields and fix adding the "readonly" modifier` | CC0052 [#86](https://github.com/code-cracker/code-cracker/issues/86)
-| ``                                              | CC0053
+| `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
 | ``                                              | CC0054
 | ``                                              | CC0055
 | ``                                              | CC0056
