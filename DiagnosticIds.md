@@ -57,7 +57,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Remove async and return task directly` | CC0051 [#151](https://github.com/code-cracker/code-cracker/issues/151)
 | `Detect read-only fields and fix adding the "readonly" modifier` | CC0052 [#86](https://github.com/code-cracker/code-cracker/issues/86)
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
-| ``                                              | CC0054
+| `JsonConvert.DeserializeObject`                 | CC0054 [#2](https://github.com/code-cracker/code-cracker/issues/2)
 | ``                                              | CC0055
 | ``                                              | CC0056
 | ``                                              | CC0057
