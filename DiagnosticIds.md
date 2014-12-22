@@ -59,7 +59,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
 | `JsonConvert.DeserializeObject`                 | CC0054 [#2](https://github.com/code-cracker/code-cracker/issues/2)
 | `Unreachable code`                              | CC0055 [#21](https://github.com/code-cracker/code-cracker/issues/21)
-| ``                                              | CC0056
+| `Remove unused variables`                       | CC0056 [#23](https://github.com/code-cracker/code-cracker/issues/23)
 | ``                                              | CC0057
 | ``                                              | CC0058
 | ``                                              | CC0059
