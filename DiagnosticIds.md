@@ -61,7 +61,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Unreachable code`                              | CC0055 [#21](https://github.com/code-cracker/code-cracker/issues/21)
 | `Remove unused variables`                       | CC0056 [#23](https://github.com/code-cracker/code-cracker/issues/23)
 | `Remove unused parameters`                      | CC0057 [#24](https://github.com/code-cracker/code-cracker/issues/24)
-| ``                                              | CC0058
+| `Encapsulate field as read-only or write-only`  | CC0058 [#26](https://github.com/code-cracker/code-cracker/issues/26)
 | ``                                              | CC0059
 | ``                                              | CC0060
 
