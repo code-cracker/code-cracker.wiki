@@ -63,7 +63,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Remove unused parameters`                      | CC0057 [#24](https://github.com/code-cracker/code-cracker/issues/24)
 | `Encapsulate field as read-only or write-only`  | CC0058 [#26](https://github.com/code-cracker/code-cracker/issues/26)
 | `Generate Equals() and GetHashCode() for reference types` | CC0059 [#50](https://github.com/code-cracker/code-cracker/issues/50)
-| ``                                              | CC0060
+| `Abstract class ctors should not have public constructors`  | CC0060 [#164](https://github.com/code-cracker/code-cracker/issues/164)
 | ``                                              | CC0061
 | ``                                              | CC0062
 | ``                                              | CC0063
