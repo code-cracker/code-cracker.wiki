@@ -64,7 +64,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Encapsulate field as read-only or write-only`  | CC0058 [#26](https://github.com/code-cracker/code-cracker/issues/26)
 | `Generate Equals() and GetHashCode() for reference types` | CC0059 [#50](https://github.com/code-cracker/code-cracker/issues/50)
 | `Abstract class ctors should not have public constructors`  | CC0060 [#164](https://github.com/code-cracker/code-cracker/issues/164)
-| ``                                              | CC0061
+| `If method returns a Task it should have the postfix "Async"` | CC0061 [#178](https://github.com/code-cracker/code-cracker/issues/178)
 | ``                                              | CC0062
 | ``                                              | CC0063
 | ``                                              | CC0064
