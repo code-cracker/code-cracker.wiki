@@ -66,7 +66,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Abstract class ctors should not have public constructors`  | CC0060 [#164](https://github.com/code-cracker/code-cracker/issues/164)
 | `If method returns a Task it should have the postfix "Async"` | CC0061 [#178](https://github.com/code-cracker/code-cracker/issues/178)
 | `Interfaces should start with an "I"`           | CC0062 [#179](https://github.com/code-cracker/code-cracker/issues/179)
-| ``                                              | CC0063
+| `Validade Uri from System.Uri`                  | CC0063
 | ``                                              | CC0064
 | ``                                              | CC0065
 | ``                                              | CC0066
