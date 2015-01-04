@@ -67,7 +67,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `If method returns a Task it should have the postfix "Async"` | CC0061 [#178](https://github.com/code-cracker/code-cracker/issues/178)
 | `Interfaces should start with an "I"`           | CC0062 [#179](https://github.com/code-cracker/code-cracker/issues/179)
 | `Validate Uri from System.Uri`                  | CC0063 [#182](https://github.com/code-cracker/code-cracker/issues/182)
-| `Validate IPAddress.Parse from System.Net`      | CC0064 
+| `Validate IPAddress.Parse from System.Net`      | CC0064 [#188](https://github.com/code-cracker/code-cracker/issues/188)
 | ``                                              | CC0065
 | ``                                              | CC0066
 | ``                                              | CC0067
