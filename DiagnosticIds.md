@@ -70,7 +70,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Validate IPAddress.Parse from System.Net`      | CC0064 [#188](https://github.com/code-cracker/code-cracker/issues/188)
 | `Remove trailling whitespace`                   | CC0065 [#201](https://github.com/code-cracker/code-cracker/issues/201)
 | `Remove trailling end of line`                  | CC0066 [#202](https://github.com/code-cracker/code-cracker/issues/202)
-| ``                                              | CC0067
+| `Virtual method call in constructor`            | CC0067 [#203] (https://github.com/code-cracker/code-cracker/issues/203)
 | ``                                              | CC0068
 | ``                                              | CC0069
 | ``                                              | CC0070
