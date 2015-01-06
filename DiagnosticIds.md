@@ -69,7 +69,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Validate Uri from System.Uri`                  | CC0063 [#182](https://github.com/code-cracker/code-cracker/issues/182)
 | `Validate IPAddress.Parse from System.Net`      | CC0064 [#188](https://github.com/code-cracker/code-cracker/issues/188)
 | `Remove trailling whitespace`                   | CC0065 [#201](https://github.com/code-cracker/code-cracker/issues/201)
-| ``                                              | CC0066
+| `Remove trailling end of line`                  | CC0066 [#202](https://github.com/code-cracker/code-cracker/issues/202)
 | ``                                              | CC0067
 | ``                                              | CC0068
 | ``                                              | CC0069
