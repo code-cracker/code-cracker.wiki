@@ -68,7 +68,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Interfaces should start with an "I"`           | CC0062 [#179](https://github.com/code-cracker/code-cracker/issues/179)
 | `Validate Uri from System.Uri`                  | CC0063 [#182](https://github.com/code-cracker/code-cracker/issues/182)
 | `Validate IPAddress.Parse from System.Net`      | CC0064 [#188](https://github.com/code-cracker/code-cracker/issues/188)
-| ``                                              | CC0065
+| `Remove trailling whitespace`                   | CC0065 [#201](https://github.com/code-cracker/code-cracker/issues/201)
 | ``                                              | CC0066
 | ``                                              | CC0067
 | ``                                              | CC0068
