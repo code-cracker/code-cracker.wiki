@@ -71,7 +71,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Remove trailling whitespace`                   | CC0065 [#201](https://github.com/code-cracker/code-cracker/issues/201)
 | `Remove trailling end of line`                  | CC0066 [#202](https://github.com/code-cracker/code-cracker/issues/202)
 | `Virtual method call in constructor`            | CC0067 [#203] (https://github.com/code-cracker/code-cracker/issues/203)
-| ``                                              | CC0068
+| `Remove private method is never used in a class `                                              | CC0068 [#204] (https://github.com/code-cracker/code-cracker/issues/204)
 | ``                                              | CC0069
 | ``                                              | CC0070
 | ``                                              | CC0071
