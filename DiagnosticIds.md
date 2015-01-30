@@ -73,7 +73,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Virtual method call in constructor`            | CC0067 [#203] (https://github.com/code-cracker/code-cracker/issues/203)
 | `Remove private method is never used in a class `                                              | CC0068 [#204] (https://github.com/code-cracker/code-cracker/issues/204)
 | `Forward cancellation token to awaited methods` | CC0069 [#234] (https://github.com/code-cracker/code-cracker/issues/234)
-| ``                                              | CC0070
+| `Use ConfigureAwait(false) on awaited task` | CC0070 [#235] (https://github.com/code-cracker/code-cracker/issues/235)
 | ``                                              | CC0071
 | ``                                              | CC0072
 | ``                                              | CC0073
