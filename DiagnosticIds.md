@@ -75,7 +75,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Forward cancellation token to awaited methods` | CC0069 [#234] (https://github.com/code-cracker/code-cracker/issues/234)
 | `Use ConfigureAwait(false) on awaited task` | CC0070 [#235] (https://github.com/code-cracker/code-cracker/issues/235)
 | `Introduce field from constructor` | CC0071 [#241] (https://github.com/code-cracker/code-cracker/issues/241)
-| `If method ends with "Async" but does not return a Task rename the method` | CC0072 [#245] (https://github.com/code-cracker/code-cracker/issues/245)
+| `If method does not return a Task it shouldn't end with "Async"` | CC0072 [#245] (https://github.com/code-cracker/code-cracker/issues/245)
 | ``                                              | CC0073
 | ``                                              | CC0074
 | ``                                              | CC0075
