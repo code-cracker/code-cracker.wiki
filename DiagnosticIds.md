@@ -77,7 +77,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Introduce field from constructor` | CC0071 [#241] (https://github.com/code-cracker/code-cracker/issues/241)
 | `If method does not return a Task it shouldn't end with "Async"` | CC0072 [#245] (https://github.com/code-cracker/code-cracker/issues/245)
 | `Add braces to switch case` | CC0073 [#252] (https://github.com/code-cracker/code-cracker/issues/252)
-| `ReadonlyFieldAnalyzer` | CC0074 [#130]
+| `ReadonlyFieldAnalyzer` | CC0074
 | `Merge nested if statements` | CC0075 [#131] (https://github.com/code-cracker/code-cracker/issues/131)
 | `Split 'if' with '&&' condition into nested 'if'-statements` | CC0076 [#130] (https://github.com/code-cracker/code-cracker/issues/130)
 | ``                                              | CC0077
