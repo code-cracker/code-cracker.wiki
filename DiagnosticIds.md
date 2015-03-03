@@ -55,7 +55,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `SimplifyRedundantBooleanComparisonsAnalyzer`   | CC0049
 | `Convert Nullable<T> to T?`                     | CC0050
 | `Remove async and return task directly` | CC0051 [#151](https://github.com/code-cracker/code-cracker/issues/151)
-| `ReadonlyFieldAnalyzer`                         | CC0052
+| `` | CC0052
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
 | `JsonConvert.DeserializeObject`                 | CC0054 [#2](https://github.com/code-cracker/code-cracker/issues/2)
 | `Unreachable code`                              | CC0055 [#21](https://github.com/code-cracker/code-cracker/issues/21)
