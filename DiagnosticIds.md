@@ -80,7 +80,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `ReadonlyFieldAnalyzer` | CC0074
 | `Merge nested if statements` | CC0075 [#131] (https://github.com/code-cracker/code-cracker/issues/131)
 | `Split 'if' with '&&' condition into nested 'if'-statements` | CC0076 [#130] (https://github.com/code-cracker/code-cracker/issues/130)
-| ``                                              | CC0077
+| `"async void" should not be used` | CC0077 [#80] (https://github.com/code-cracker/code-cracker/issues/80)
 | ``                                              | CC0078
 | ``                                              | CC0079
 | ``                                              | CC0080
