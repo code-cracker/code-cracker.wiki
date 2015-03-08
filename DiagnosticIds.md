@@ -81,8 +81,8 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Merge nested if statements` | CC0075 [#131] (https://github.com/code-cracker/code-cracker/issues/131)
 | `Split 'if' with '&&' condition into nested 'if'-statements` | CC0076 [#130] (https://github.com/code-cracker/code-cracker/issues/130)
 | `"async void" should not be used` | CC0077 [#80] (https://github.com/code-cracker/code-cracker/issues/80)
-| ``                                              | CC0078
-| ``                                              | CC0079
+| `Verifies if "reference type" parameters are null` | CC0078 [#132] (https://github.com/code-cracker/code-cracker/issues/132)
+| `Convert numerical literal from decimal to hex and hex to decimal`| CC0079 [#119] (https://github.com/code-cracker/code-cracker/issues/119)
 | ``                                              | CC0080
 
 
