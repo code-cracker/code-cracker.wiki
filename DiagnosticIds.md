@@ -59,7 +59,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
 | `JsonConvert.DeserializeObject`                 | CC0054 [#2](https://github.com/code-cracker/code-cracker/issues/2)
 | `Unreachable code`                              | CC0055 [#21](https://github.com/code-cracker/code-cracker/issues/21)
-| `Remove unused variables`                       | CC0056 [#23](https://github.com/code-cracker/code-cracker/issues/23)
+| `Check arguments in String.Format`              | CC0056 [#116](https://github.com/code-cracker/code-cracker/issues/116)
 | `Remove unused parameters`                      | CC0057 [#24](https://github.com/code-cracker/code-cracker/issues/24)
 | `Encapsulate field as read-only or write-only`  | CC0058 [#26](https://github.com/code-cracker/code-cracker/issues/26)
 | `Generate Equals() and GetHashCode() for reference types` | CC0059 [#50](https://github.com/code-cracker/code-cracker/issues/50)
