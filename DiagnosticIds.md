@@ -85,7 +85,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert numerical literal from decimal to hex and hex to decimal`| CC0079 [#119] (https://github.com/code-cracker/code-cracker/issues/119)
 | `Change IIF to If to short circuit evaulations` | CC0080
 | `Use static Regex.IsMatch `                     | CC0081 [#297] (https://github.com/code-cracker/code-cracker/issues/297)
-| ``                                              | CC0082
+| `Compute Constant Value of an expression` | CC0082 [#117] (https://github.com/code-cracker/code-cracker/issues/117)
 | ``                                              | CC0083
 | ``                                              | CC0084
 | ``                                              | CC0085
