@@ -87,7 +87,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Use static Regex.IsMatch `                     | CC0081 [#297] (https://github.com/code-cracker/code-cracker/issues/297)
 | `Compute Constant Value of an expression` | CC0082 [#117] (https://github.com/code-cracker/code-cracker/issues/117)
 | `Add property to constructor` | CC0083 [#307] (https://github.com/code-cracker/code-cracker/issues/307)
-| ``                                              | CC0084
+| `Use String Empty ` | [#120] https://github.com/code-cracker/code-cracker/issues/120)                                             | CC0084
 | ``                                              | CC0085
 | ``                                              | CC0086
 | ``                                              | CC0087
