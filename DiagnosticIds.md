@@ -88,7 +88,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Compute Constant Value of an expression` | CC0082 [#117] (https://github.com/code-cracker/code-cracker/issues/117)
 | `Add property to constructor` | CC0083 [#307] (https://github.com/code-cracker/code-cracker/issues/307)
 | `Use String.Empty ` | CC0084 [#120] (https://github.com/code-cracker/code-cracker/issues/120)  
-| ``                                              | CC0085
+| `Convert '==' to 'Equals'` | CC0085 [#118] (https://github.com/code-cracker/code-cracker/issues/118)
 | ``                                              | CC0086
 | ``                                              | CC0087
 | ``                                              | CC0088
