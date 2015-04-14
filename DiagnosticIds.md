@@ -89,7 +89,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Add property to constructor` | CC0083 [#307] (https://github.com/code-cracker/code-cracker/issues/307)
 | `Use String.Empty ` | CC0084 [#120] (https://github.com/code-cracker/code-cracker/issues/120)  
 | `Convert '==' to 'Equals'` | CC0085 [#118] (https://github.com/code-cracker/code-cracker/issues/118)
-| ``                                              | CC0086
+| `Convert 'Equals' to '=='` | CC0086 [#118] (https://github.com/code-cracker/code-cracker/issues/118)
 | ``                                              | CC0087
 | ``                                              | CC0088
 | ``                                              | CC0089
