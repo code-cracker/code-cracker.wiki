@@ -90,7 +90,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Use String.Empty ` | CC0084 [#120] (https://github.com/code-cracker/code-cracker/issues/120)  
 | `Convert '==' to 'Equals'` | CC0085 [#118] (https://github.com/code-cracker/code-cracker/issues/118)
 | `Convert 'Equals' to '=='` | CC0086 [#118] (https://github.com/code-cracker/code-cracker/issues/118)
-| ``                                              | CC0087
+| `Invert if` | CC0087 [#88] (https://github.com/code-cracker/code-cracker/issues/88)
 | ``                                              | CC0088
 | ``                                              | CC0089
 | ``                                              | CC0090
