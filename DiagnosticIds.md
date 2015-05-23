@@ -92,7 +92,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert 'Equals' to '=='` | CC0086 [#118] (https://github.com/code-cracker/code-cracker/issues/118)
 | `Invert if` | CC0087 [#88] (https://github.com/code-cracker/code-cracker/issues/88)
 | `Use "" instead of String.Empty` | CC0088 [#354] (https://github.com/code-cracker/code-cracker/issues/354)
-| ``                                              | CC0089
+| `Remove Redundant Else Clause`                                              | CC0089 [#355] (https://github.com/code-cracker/code-cracker/issues/355)
 | ``                                              | CC0090
 
 
