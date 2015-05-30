@@ -94,7 +94,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Use "" instead of String.Empty` | CC0088 [#354] (https://github.com/code-cracker/code-cracker/issues/354)
 | `Remove Redundant Else Clause` | CC0089 [#355] (https://github.com/code-cracker/code-cracker/issues/355)
 | `Verify if xml docs have the correct parameters` | CC0090 [#357] (https://github.com/code-cracker/code-cracker/issues/357)
-| ``                                              | CC0091
+| `Make method static if possible` | CC0091 [#364] (https://github.com/code-cracker/code-cracker/issues/364)
 | ``                                              | CC0092
 | ``                                              | CC0093
 | ``                                              | CC0094
