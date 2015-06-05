@@ -95,7 +95,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Remove Redundant Else Clause` | CC0089 [#355] (https://github.com/code-cracker/code-cracker/issues/355)
 | `Verify if xml docs have the correct parameters` | CC0090 [#357] (https://github.com/code-cracker/code-cracker/issues/357)
 | `Make method static if possible` | CC0091 [#364] (https://github.com/code-cracker/code-cracker/issues/364)
-| ``                                              | CC0092
+| `"All" to "Not Any"`                            | CC0092 [#31](https://github.com/code-cracker/code-cracker/issues/31)
 | ``                                              | CC0093
 | ``                                              | CC0094
 | ``                                              | CC0095
