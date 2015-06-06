@@ -96,7 +96,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Verify if xml docs have the correct parameters` | CC0090 [#357] (https://github.com/code-cracker/code-cracker/issues/357)
 | `Make method static if possible` | CC0091 [#364] (https://github.com/code-cracker/code-cracker/issues/364)
 | `"All" to "Not Any"`                            | CC0092 [#31](https://github.com/code-cracker/code-cracker/issues/31)
-| ``                                              | CC0093
+| `Remove virtual modifier if possible` | CC0093 [#371](https://github.com/code-cracker/code-cracker/issues/371)
 | ``                                              | CC0094
 | ``                                              | CC0095
 | ``                                              | CC0096
