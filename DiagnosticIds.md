@@ -97,7 +97,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Make method static if possible` | CC0091 [#364] (https://github.com/code-cracker/code-cracker/issues/364)
 | `"All" to "Not Any"`                            | CC0092 [#31](https://github.com/code-cracker/code-cracker/issues/31)
 | `Remove virtual modifier if possible` | CC0093 [#371](https://github.com/code-cracker/code-cracker/issues/371)
-| ``                                              | CC0094
+| `Seal member if possible` | CC0094 [#372](https://github.com/code-cracker/code-cracker/issues/372)
 | ``                                              | CC0095
 | ``                                              | CC0096
 | ``                                              | CC0097
