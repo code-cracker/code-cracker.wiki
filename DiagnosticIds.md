@@ -99,7 +99,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Remove virtual modifier if possible` | CC0093 [#371](https://github.com/code-cracker/code-cracker/issues/371)
 | `Seal member if possible` | CC0094 [#372](https://github.com/code-cracker/code-cracker/issues/372)
 | `ChangeConsoleWriteLineToStringInterpolation` | CC0095 [#380](https://github.com/code-cracker/code-cracker/issues/380)
-| `Extract class to a new file                    | CC0096 [#382](https://github.com/code-cracker/code-cracker/issues/382)
+| `Extract class to a new file`                   | CC0096 [#382](https://github.com/code-cracker/code-cracker/issues/382)
 | ``                                              | CC0097
 | ``                                              | CC0098
 | ``                                              | CC0099
