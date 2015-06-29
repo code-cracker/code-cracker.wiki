@@ -53,7 +53,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `PropertyPrivateSetAnalyzer`                    | CC0047
 | `StringFormatAnalyzer`                          | CC0048
 | `SimplifyRedundantBooleanComparisonsAnalyzer`   | CC0049
-| | CC0050
+| `Convert loop to linq expression` | CC0050 [#22](https://github.com/code-cracker/code-cracker/issues/22)
 | `Remove async and return task directly` | CC0051 [#151](https://github.com/code-cracker/code-cracker/issues/151)
 | `` | CC0052
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
