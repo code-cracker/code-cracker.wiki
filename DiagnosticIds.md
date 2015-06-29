@@ -53,7 +53,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `PropertyPrivateSetAnalyzer`                    | CC0047
 | `StringFormatAnalyzer`                          | CC0048
 | `SimplifyRedundantBooleanComparisonsAnalyzer`   | CC0049
-| `Convert Nullable<T> to T?`                     | CC0050
+| | CC0050
 | `Remove async and return task directly` | CC0051 [#151](https://github.com/code-cracker/code-cracker/issues/151)
 | `` | CC0052
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
