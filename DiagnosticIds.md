@@ -102,7 +102,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Extract class to a new file`                   | CC0096 [#382](https://github.com/code-cracker/code-cracker/issues/382)
 | `XmlDocumentationAnalyzer - Missing params` | CC0097 [#488](https://github.com/code-cracker/code-cracker/issues/488)
 | `Prefer "Count" to "Count()"` | CC0098 [#489](https://github.com/code-cracker/code-cracker/issues/489)
-| ``                                              | CC0099
+| `Prefer "Any" to "Count() > 0"` | CC0099 [#490](https://github.com/code-cracker/code-cracker/issues/490)
 | ``                                              | CC0100
 | ``                                              | CC0101
 
