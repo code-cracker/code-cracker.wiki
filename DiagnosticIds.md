@@ -103,7 +103,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `XmlDocumentationAnalyzer - Missing params` | CC0097 [#488](https://github.com/code-cracker/code-cracker/issues/488)
 | `Prefer "Count" to "Count()"` | CC0098 [#489](https://github.com/code-cracker/code-cracker/issues/489)
 | `Prefer "Any" to "Count() > 0"` | CC0099 [#490](https://github.com/code-cracker/code-cracker/issues/490)
-| ``                                              | CC0100
+| `IEnumerable possibly being enumerated more than once` | CC0100 [#491](https://github.com/code-cracker/code-cracker/issues/491)
 | ``                                              | CC0101
 
 
