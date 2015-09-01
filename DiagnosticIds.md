@@ -93,14 +93,14 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Invert if` | CC0087 [#88] (https://github.com/code-cracker/code-cracker/issues/88)
 | `Use "" instead of String.Empty` | CC0088 [#354] (https://github.com/code-cracker/code-cracker/issues/354)
 | `Remove Redundant Else Clause` | CC0089 [#355] (https://github.com/code-cracker/code-cracker/issues/355)
-| `Verify if xml docs have the correct parameters` | CC0090 [#357] (https://github.com/code-cracker/code-cracker/issues/357)
+| `XmlDocumentationAnalyzer - Incorrect params` | CC0090 [#357] (https://github.com/code-cracker/code-cracker/issues/357)
 | `Make method static if possible` | CC0091 [#364] (https://github.com/code-cracker/code-cracker/issues/364)
 | `"All" to "Not Any"`                            | CC0092 [#31](https://github.com/code-cracker/code-cracker/issues/31)
 | `Remove virtual modifier if possible` | CC0093 [#371](https://github.com/code-cracker/code-cracker/issues/371)
 | `Seal member if possible` | CC0094 [#372](https://github.com/code-cracker/code-cracker/issues/372)
 | `ChangeConsoleWriteLineToStringInterpolation` | CC0095 [#380](https://github.com/code-cracker/code-cracker/issues/380)
 | `Extract class to a new file`                   | CC0096 [#382](https://github.com/code-cracker/code-cracker/issues/382)
-| ``                                              | CC0097
+| `XmlDocumentationAnalyzer - Missing params` | CC0097 [#488](https://github.com/code-cracker/code-cracker/issues/488)
 | ``                                              | CC0098
 | ``                                              | CC0099
 | ``                                              | CC0100
