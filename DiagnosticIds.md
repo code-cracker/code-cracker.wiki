@@ -106,7 +106,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `IEnumerable possibly being enumerated more than once` | CC0100 [#491](https://github.com/code-cracker/code-cracker/issues/491)
 | `Convert abstract class to interface`  | CC0101 [#506](https://github.com/code-cracker/code-cracker/issues/506)
 | `Convert Interface to abstract class` | CC0102 [#507](https://github.com/code-cracker/code-cracker/issues/507)
-| ``                                              | CC0103
+| `Convert method to property` | CC0103 [#508](https://github.com/code-cracker/code-cracker/issues/508)
 | ``                                              | CC0104
 | ``                                              | CC0105
 | ``                                              | CC0106
