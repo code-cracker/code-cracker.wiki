@@ -107,7 +107,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert abstract class to interface`  | CC0101 [#506](https://github.com/code-cracker/code-cracker/issues/506)
 | `Convert Interface to abstract class` | CC0102 [#507](https://github.com/code-cracker/code-cracker/issues/507)
 | `Convert method to property` | CC0103 [#508](https://github.com/code-cracker/code-cracker/issues/508)
-| ``                                              | CC0104
+| `Convert to block bodied method from expression bodied method`  | CC0104 [#509](https://github.com/code-cracker/code-cracker/issues/509)
 | ``                                              | CC0105
 | ``                                              | CC0106
 | ``                                              | CC0107
