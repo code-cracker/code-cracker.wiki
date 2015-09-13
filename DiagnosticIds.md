@@ -4,7 +4,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 
 | Analyzer                                        | ID     
 | -------- 				                          | ------ 
-| `AlwaysUseVarAnalyzer`                          | CC0001 
+| `AlwaysUseVarAnalyzer_NonPrimitives` | CC0001 
 | `ArgumentExceptionAnalyzer`                     | CC0002 
 | `CatchEmptyAnalyzer`                            | CC0003 
 | `EmptyCatchBlockAnalyzer`                       | CC0004
@@ -108,7 +108,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert Interface to abstract class` | CC0102 [#507](https://github.com/code-cracker/code-cracker/issues/507)
 | `Convert method to property` | CC0103 [#508](https://github.com/code-cracker/code-cracker/issues/508)
 | `Convert to block bodied method from expression bodied method`  | CC0104 [#509](https://github.com/code-cracker/code-cracker/issues/509)
-| ``                                              | CC0105
+| `AlwaysUseVarAnalyzer_Primitives` | CC0105 [#407](https://github.com/code-cracker/code-cracker/issues/407)
 | ``                                              | CC0106
 | ``                                              | CC0107
 | ``                                              | CC0108
