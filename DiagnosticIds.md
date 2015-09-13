@@ -104,7 +104,17 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Prefer "Count" to "Count()"` | CC0098 [#489](https://github.com/code-cracker/code-cracker/issues/489)
 | `Prefer "Any" to "Count() > 0"` | CC0099 [#490](https://github.com/code-cracker/code-cracker/issues/490)
 | `IEnumerable possibly being enumerated more than once` | CC0100 [#491](https://github.com/code-cracker/code-cracker/issues/491)
-| ``                                              | CC0101
+| `Convert abstract class to interface`  | CC0101 [#506](https://github.com/code-cracker/code-cracker/issues/506)
+| ``                                              | CC0102
+| ``                                              | CC0103
+| ``                                              | CC0104
+| ``                                              | CC0105
+| ``                                              | CC0106
+| ``                                              | CC0107
+| ``                                              | CC0108
+| ``                                              | CC0109
+| ``                                              | CC0110
+| ``                                              | CC0111
 
 
 Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
