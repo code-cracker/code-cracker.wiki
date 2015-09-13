@@ -110,7 +110,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert to block bodied method from expression bodied method`  | CC0104 [#509](https://github.com/code-cracker/code-cracker/issues/509)
 | `AlwaysUseVarAnalyzer_Primitives` | CC0105 [#407](https://github.com/code-cracker/code-cracker/issues/407)
 | `Create PropertyChangedEventArgs statically` | CC0106 [#42](https://github.com/code-cracker/code-cracker/issues/42)
-| ``                                              | CC0107
+| `Convert anonymous delegate to lambda expression`  | CC0107 [#122](https://github.com/code-cracker/code-cracker/issues/122)
 | ``                                              | CC0108
 | ``                                              | CC0109
 | ``                                              | CC0110
