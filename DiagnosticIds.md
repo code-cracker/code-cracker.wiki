@@ -109,7 +109,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert method to property` | CC0103 [#508](https://github.com/code-cracker/code-cracker/issues/508)
 | `Convert to block bodied method from expression bodied method`  | CC0104 [#509](https://github.com/code-cracker/code-cracker/issues/509)
 | `AlwaysUseVarAnalyzer_Primitives` | CC0105 [#407](https://github.com/code-cracker/code-cracker/issues/407)
-| ``                                              | CC0106
+| `Create PropertyChangedEventArgs statically` | CC0106 [#42](https://github.com/code-cracker/code-cracker/issues/42)
 | ``                                              | CC0107
 | ``                                              | CC0108
 | ``                                              | CC0109
