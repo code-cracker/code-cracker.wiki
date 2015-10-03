@@ -111,7 +111,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `AlwaysUseVarAnalyzer_Primitives` | CC0105 [#407](https://github.com/code-cracker/code-cracker/issues/407)
 | `Create PropertyChangedEventArgs statically` | CC0106 [#42](https://github.com/code-cracker/code-cracker/issues/42)
 | `Convert anonymous delegate to lambda expression`  | CC0107 [#122](https://github.com/code-cracker/code-cracker/issues/122)
-| ``                                              | CC0108
+| `NameOfAnalyzer_External` | CC0108 [#518](https://github.com/code-cracker/code-cracker/issues/518)
 | ``                                              | CC0109
 | ``                                              | CC0110
 | ``                                              | CC0111
