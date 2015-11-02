@@ -112,7 +112,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Create PropertyChangedEventArgs statically` | CC0106 [#42](https://github.com/code-cracker/code-cracker/issues/42)
 | `Convert anonymous delegate to lambda expression`  | CC0107 [#122](https://github.com/code-cracker/code-cracker/issues/122)
 | `NameOfAnalyzer_External` | CC0108 [#518](https://github.com/code-cracker/code-cracker/issues/518)
-| `Implement interface and delegate calls to decoratee` | CC0109 [#572](https://github.com/code-cracker/code-cracker/issues/572)
+| `Implement interface and delegate calls to decorate` | CC0109 [#572](https://github.com/code-cracker/code-cracker/issues/572)
 | ``                                              | CC0110
 | ``                                              | CC0111
 | ``                                              | CC0112
