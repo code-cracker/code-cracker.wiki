@@ -115,6 +115,9 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Implement interface and delegate calls to decoratee` | CC0109 [#572](https://github.com/code-cracker/code-cracker/issues/572)
 | ``                                              | CC0110
 | ``                                              | CC0111
-
+| ``                                              | CC0112
+| ``                                              | CC0113
+| ``                                              | CC0114
+| ``                                              | CC0115
 
 Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
