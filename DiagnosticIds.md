@@ -113,7 +113,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert anonymous delegate to lambda expression`  | CC0107 [#122](https://github.com/code-cracker/code-cracker/issues/122)
 | `NameOfAnalyzer_External` | CC0108 [#518](https://github.com/code-cracker/code-cracker/issues/518)
 | `Implement interface and delegate calls to decorate` | CC0109 [#572](https://github.com/code-cracker/code-cracker/issues/572)
-| ``                                              | CC0110
+| `Check consistency of optional parameter default value` | CC0110 [#575](https://github.com/code-cracker/code-cracker/issues/575)
 | ``                                              | CC0111
 | ``                                              | CC0112
 | ``                                              | CC0113
