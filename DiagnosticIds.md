@@ -115,7 +115,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Implement interface and delegate calls to decorate` | CC0109 [#572](https://github.com/code-cracker/code-cracker/issues/572)
 | `Check consistency of optional parameter default value` | CC0110 [#575](https://github.com/code-cracker/code-cracker/issues/575)
 | `Check arguments in String.Format (Warning)` | CC0111
-| ``                                              | CC0112
+| `Readonly reference field is never assigned and is used` | CC0112 [#647](https://github.com/code-cracker/code-cracker/issues/647)
 | ``                                              | CC0113
 | ``                                              | CC0114
 | ``                                              | CC0115
