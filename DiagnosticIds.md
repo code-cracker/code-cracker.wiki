@@ -116,7 +116,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Check consistency of optional parameter default value` | CC0110 [#575](https://github.com/code-cracker/code-cracker/issues/575)
 | `Check arguments in String.Format (Warning)` | CC0111
 | `Readonly reference field is never assigned and is used` | CC0112 [#647](https://github.com/code-cracker/code-cracker/issues/647)
-| ``                                              | CC0113
+| `IsNullOrWhiteSpace or IsNullOrEmpty` | CC0113 [#695](https://github.com/code-cracker/code-cracker/issues/695)
 | ``                                              | CC0114
 | ``                                              | CC0115
 
