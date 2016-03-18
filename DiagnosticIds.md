@@ -118,6 +118,6 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Readonly reference field is never assigned and is used` | CC0112 [#647](https://github.com/code-cracker/code-cracker/issues/647)
 | `IsNullOrWhiteSpace or IsNullOrEmpty` | CC0113 [#695](https://github.com/code-cracker/code-cracker/issues/695)
 | `Convert assignment to function name to return statement` | CC0114 [#737](https://github.com/code-cracker/code-cracker/issues/737)
-| ``                                              | CC0115
+| `Hoist common sub-expression` | CC0115 [#739](https://github.com/code-cracker/code-cracker/issues/739)
 
 Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
