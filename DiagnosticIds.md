@@ -3,8 +3,8 @@
 After discussions on issue [41](https://github.com/code-cracker/code-cracker/issues/41) we have decided on the format `CC0001` for the diagnostic ids.
 
 | Analyzer                                        | ID     
-| -------- 				                          | ------ 
-| `AlwaysUseVarAnalyzer_NonPrimitives` | CC0001 
+| -------- 				          | ------ 
+| `AlwaysUseVarAnalyzer_NonPrimitives`            | CC0001 
 | `ArgumentExceptionAnalyzer`                     | CC0002 
 | `CatchEmptyAnalyzer`                            | CC0003 
 | `EmptyCatchBlockAnalyzer`                       | CC0004
@@ -120,5 +120,6 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert assignment to function name to return statement` | CC0114 [#737](https://github.com/code-cracker/code-cracker/issues/737)
 | `Hoist common sub-expression` | CC0115 [#739](https://github.com/code-cracker/code-cracker/issues/739)
 | `Replace assignment to variable with increment of variable` | CC0116 [#742](https://github.com/code-cracker/code-cracker/issues/742)
+|`Left and right side of assignment must not be the same entity` | CC0116
 
 Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
