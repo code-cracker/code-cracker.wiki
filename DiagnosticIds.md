@@ -121,5 +121,20 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Hoist common sub-expression` | CC0115 [#739](https://github.com/code-cracker/code-cracker/issues/739)
 | `Replace assignment to variable with increment of variable` | CC0116 [#742](https://github.com/code-cracker/code-cracker/issues/742)
 |`Left and right side of assignment must not be the same entity` | CC0116 [#746](https://github.com/code-cracker/code-cracker/issues/746)
+|`Remove @ from variables that are not keywords` | CC0117 [#746](https://github.com/code-cracker/code-cracker/issues/747)
+|`` | CC0118
+|`` | CC0119
+|`` | CC0120
+|`` | CC0121
+|`` | CC0122
+|`` | CC0123
+|`` | CC0124
+|`` | CC0125
+|`` | CC0126
+|`` | CC0127
+|`` | CC0128
+|`` | CC0129
+|`` | CC0130
+
 
 Whenever an issue is ready to work and will produce an analyzer we should assign it a diagnostic id.
