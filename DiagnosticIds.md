@@ -19,7 +19,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `TernaryOperatorAnalyzer` (return)              | CC0013
 | `TernaryOperatorAnalyzer` (assignment)          | CC0014
 | `UnnecessaryParenthesisAnalyzer`                | CC0015
-| `CopyEventToVariableBeforeFireAnalyzer`         | CC0016
+| ``         | CC0016 (removed, was CopyEventToVariableBeforeFireAnalyzer)
 | `AutoPropertyAnalyzer`                          | CC0017
 | `ExistenceOperatorAnalyzer`                     | CC0018
 | `ConvertToSwitchAnalyzer`                       | CC0019
