@@ -123,7 +123,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 |`Left and right side of assignment must not be the same entity` | CC0116 [#746](https://github.com/code-cracker/code-cracker/issues/746)
 |`Remove @ from variables that are not keywords` | CC0117 [#746](https://github.com/code-cracker/code-cracker/issues/747)
 |`Remove Unnecessary ToString in String Concatenation` | CC0118 [#753](https://github.com/code-cracker/code-cracker/issues/753)
-|`` | CC0119
+|`If statement can be replaced by null coalescing operator` | CC0119[#765])https://github.com/code-cracker/code-cracker/issues/765)
 |`` | CC0120
 |`` | CC0121
 |`` | CC0122
