@@ -125,7 +125,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 |`Remove Unnecessary ToString in String Concatenation` | CC0118 [#753](https://github.com/code-cracker/code-cracker/issues/753)
 |`If statement can be replaced by null coalescing operator` | CC0119[#765](https://github.com/code-cracker/code-cracker/issues/765)
 |`Suggest Case Else for Select Case statements` | CC0120 [#767](https://github.com/code-cracker/code-cracker/issues/767)
-|`Additional code fixes for CS1501` | CC0121 [#769](https://github.com/code-cracker/code-cracker/issues/769)
+|`` | CC0121
 |`` | CC0122
 |`` | CC0123
 |`` | CC0124
