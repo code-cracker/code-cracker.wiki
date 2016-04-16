@@ -55,7 +55,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `SimplifyRedundantBooleanComparisonsAnalyzer`   | CC0049
 | `Convert loop to linq expression` | CC0050 [#22](https://github.com/code-cracker/code-cracker/issues/22)
 | `Remove async and return task directly` | CC0051 [#151](https://github.com/code-cracker/code-cracker/issues/151)
-| `` | CC0052
+| `ReadOnlyField` | CC0052
 | `ColorTranslator.FromHtml`                      | CC0053 [#1](https://github.com/code-cracker/code-cracker/issues/1)
 | `JsonConvert.DeserializeObject`                 | CC0054 [#2](https://github.com/code-cracker/code-cracker/issues/2)
 | `Unreachable code`                              | CC0055 [#21](https://github.com/code-cracker/code-cracker/issues/21)
@@ -125,7 +125,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 |`Remove Unnecessary ToString in String Concatenation` | CC0118 [#753](https://github.com/code-cracker/code-cracker/issues/753)
 |`If statement can be replaced by null coalescing operator` | CC0119[#765](https://github.com/code-cracker/code-cracker/issues/765)
 |`Suggest Case Else for Select Case statements` | CC0120 [#767](https://github.com/code-cracker/code-cracker/issues/767)
-|`` | CC0121
+|`ReadOnlyField_ComplexValueTypes` | CC0121 [#775](https://github.com/code-cracker/code-cracker/issues/775)
 |`` | CC0122
 |`` | CC0123
 |`` | CC0124
