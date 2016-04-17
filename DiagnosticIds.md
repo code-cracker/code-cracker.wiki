@@ -126,7 +126,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 |`If statement can be replaced by null coalescing operator` | CC0119[#765](https://github.com/code-cracker/code-cracker/issues/765)
 |`Suggest Case Else for Select Case statements` | CC0120 [#767](https://github.com/code-cracker/code-cracker/issues/767)
 |`ReadOnlyField_ComplexValueTypes` | CC0121 [#775](https://github.com/code-cracker/code-cracker/issues/775)
-|`` | CC0122
+|`Replace Task.Result with await Task` | CC0122 [#734](https://github.com/code-cracker/code-cracker/issues/734)
 |`` | CC0123
 |`` | CC0124
 |`` | CC0125
