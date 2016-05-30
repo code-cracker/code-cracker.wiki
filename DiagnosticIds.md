@@ -128,7 +128,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 |`ReadOnlyField_ComplexValueTypes` | CC0121 [#775](https://github.com/code-cracker/code-cracker/issues/775)
 |`Replace Task.Result with await Task` | CC0122 [#734](https://github.com/code-cracker/code-cracker/issues/734)
 |`Rewrite a call using named arguments` | CC0123 [#786](https://github.com/code-cracker/code-cracker/issues/786)
-|`` | CC0124
+|`Replace if statement or operator with call to Math.Max` | CC0124 [#799](https://github.com/code-cracker/code-cracker/issues/799)
 |`` | CC0125
 |`` | CC0126
 |`` | CC0127
