@@ -120,7 +120,6 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 | `Convert assignment to function name to return statement` | CC0114 [#737](https://github.com/code-cracker/code-cracker/issues/737)
 | `Hoist common sub-expression` | CC0115 [#739](https://github.com/code-cracker/code-cracker/issues/739)
 | `Replace assignment to variable with increment of variable` | CC0116 [#742](https://github.com/code-cracker/code-cracker/issues/742)
-|`Left and right side of assignment must not be the same entity` | CC0116 [#746](https://github.com/code-cracker/code-cracker/issues/746)
 |`Remove @ from variables that are not keywords` | CC0117 [#746](https://github.com/code-cracker/code-cracker/issues/747)
 |`Remove Unnecessary ToString in String Concatenation` | CC0118 [#753](https://github.com/code-cracker/code-cracker/issues/753)
 |`If statement can be replaced by null coalescing operator` | CC0119[#765](https://github.com/code-cracker/code-cracker/issues/765)
@@ -130,7 +129,7 @@ After discussions on issue [41](https://github.com/code-cracker/code-cracker/iss
 |`Rewrite a call using named arguments` | CC0123 [#786](https://github.com/code-cracker/code-cracker/issues/786)
 |`Replace if statement or operator with call to Math.Max` | CC0124 [#799](https://github.com/code-cracker/code-cracker/issues/799)
 |`Replace getter only properties with backing readonly field with getter-only auto-property` | CC0125 [#881](https://github.com/code-cracker/code-cracker/issues/881)
-|`` | CC0126
+|`Left and right side of assignment must not be the same entity` | CC0126 [#746](https://github.com/code-cracker/code-cracker/issues/746)
 |`` | CC0127
 |`` | CC0128
 |`` | CC0129
